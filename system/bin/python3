@@ -1,0 +1,8 @@
+#!/system/bin/sh
+
+PREFIX=/data/Python
+
+export PYTHONHOME=$PREFIX
+export LD_LIBRARY_PATH=$PREFIX/lib:$LD_LIBRARY_PATH
+
+exec $PREFIX/bin/python3.13 "$@"

@@ -1,0 +1,7 @@
+# id 只能填 字母 数字 半角符号
+id=PythonforAndroid
+name=Python 3.13.5
+version=v3.13.5
+versionCode=313
+author=Zhang
+description=为系统挂载 Python 解释器(版本: 3.13.5)
